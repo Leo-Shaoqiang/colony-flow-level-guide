@@ -29,3 +29,31 @@ Blank cells mean the value has not been recorded in this repository yet; read th
 ## Where the search demand sits
 
 Three levels account for most of the impressions this guide receives, so their pages are the ones to check first: [level 740](https://colonyflowhelper.com/level/740/), [level 310](https://colonyflowhelper.com/level/310/) and [level 517](https://colonyflowhelper.com/level/517/). The full browsable index is at [levels](https://colonyflowhelper.com/levels/).
+
+---
+
+## Related Verified Level Guides (Closed-Loop Network)
+
+### 1. Official Walkthrough Direct Deep Links
+- **Level 701**: [Colony Flow level 701 strategy](https://colonyflowhelper.com/level/701/)
+- **Level 740**: [Colony Flow level 740 walkthrough](https://colonyflowhelper.com/level/740/)
+- **Level 310**: [Colony Flow level 310 walkthrough](https://colonyflowhelper.com/level/310/)
+- **Level 517**: [Colony Flow level 517 walkthrough](https://colonyflowhelper.com/level/517/)
+- **All Levels**: [Colony Flow level directory](https://colonyflowhelper.com/levels/)
+
+### 2. Multi-Platform Companion Guides
+- **GitBook Docs Space**:
+  - [Level 701 Guide](https://flopkit.gitbook.io/colony-flow-level-guide/colony-flow-level-guide-1)
+  - [Level 740 Walkthrough](https://flopkit.gitbook.io/colony-flow-level-guide/colony-flow-level-740-walkthrough)
+  - [Level 310 Walkthrough](https://flopkit.gitbook.io/colony-flow-level-guide/colony-flow-level-310-walkthrough)
+- **DEV Community**:
+  - [Level 740 Guide](https://dev.to/colonyflownotes/colony-flow-level-740-why-the-tray-stalls-at-102-and-how-to-get-past-it-5f6f)
+  - [Level 517 Guide](https://dev.to/colonyflownotes/colony-flow-level-517-walkthrough-why-the-tray-fills-with-3-orange-stacks-4a3n)
+- **Substack Column**:
+  - [Level 701 Guide](https://colonyflowguide.substack.com/p/mastering-colony-flow-level-701-the)
+  - [Timestamp Analysis](https://colonyflowguide.substack.com/p/colony-flow-timestamps-explained)
+
+### 3. Repository Docs
+- [Tray and Conveyor Mechanics](tray-and-conveyor.md)
+- [Pre-Clear Pacing Checklist](pacing-checklist.md)
+- [Repository README](../README.md)
